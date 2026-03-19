@@ -30,7 +30,7 @@
     "node": "18.17.1"
   },
   "dependencies": {
-    "semver": "^7.3.4"
+    "semver": "^5.7.2"
   },
   "devDependencies": {
     "@types/jest": "^27.4.0",
