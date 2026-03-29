@@ -42,7 +42,7 @@
     "md5": "^2.2.1",
     "memory-fs": "^0.4.1",
     "node-fetch": "^2.6.0",
-    "picomatch": "^4.0.1",
+    "picomatch": "^4.0.4",
     "querystring": "^0.2.0",
     "raven": "^2.6.4",
     "react-native-reanimated": "~3.6.0",
